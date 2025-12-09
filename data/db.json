@@ -1,0 +1,131 @@
+{
+  "products": [
+    {
+      "name": "powerd 4",
+      "description": "controler axes",
+      "type": "hardware",
+      "id": "oh572f",
+      "createdAt": "2025-12-05T20:11:42.405Z",
+      "assessments": {
+        "CRA": {
+          "regulation": "CRA",
+          "answers": {
+            "cra-6": true,
+            "cra-5": true,
+            "cra-1": true,
+            "cra-4": true,
+            "cra-2": true
+          },
+          "notes": {},
+          "classification": "Important Class I",
+          "status": "draft",
+          "updatedAt": "2025-12-05T23:18:22.588Z"
+        },
+        "NIS2": {
+          "regulation": "NIS2",
+          "answers": {
+            "nis2-3": true,
+            "nis2-2": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:12:57.219Z"
+        },
+        "ISO27001": {
+          "regulation": "ISO27001",
+          "answers": {
+            "iso27001-1": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:34:53.963Z"
+        },
+        "GDPR": {
+          "regulation": "GDPR",
+          "answers": {
+            "gdpr-13": true,
+            "gdpr-12": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T21:06:53.203Z"
+        }
+      }
+    },
+    {
+      "name": "ida 4",
+      "description": "dasd",
+      "type": "software",
+      "id": "yooykt",
+      "createdAt": "2025-12-05T20:40:57.401Z",
+      "assessments": {
+        "GDPR": {
+          "regulation": "GDPR",
+          "answers": {
+            "gdpr-11": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:41:16.100Z"
+        },
+        "ISO27001": {
+          "regulation": "ISO27001",
+          "answers": {
+            "iso27001-1": true,
+            "iso27001-2": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:41:20.598Z"
+        },
+        "NIS2": {
+          "regulation": "NIS2",
+          "answers": {
+            "nis2-1": true,
+            "nis2-2": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:41:24.301Z"
+        },
+        "CRA": {
+          "regulation": "CRA",
+          "answers": {
+            "cra-9": true,
+            "cra-8": true
+          },
+          "notes": {},
+          "status": "draft",
+          "updatedAt": "2025-12-05T20:41:28.154Z"
+        }
+      }
+    },
+    {
+      "name": "word 2022",
+      "description": "jjhkghhjjhk lij",
+      "type": "software",
+      "id": "pwmxl",
+      "createdAt": "2025-12-06T19:02:58.756Z",
+      "assessments": {
+        "CRA": {
+          "regulation": "CRA",
+          "answers": {
+            "cra-1": true,
+            "cra-6": true
+          },
+          "notes": {},
+          "classification": "Default",
+          "status": "draft",
+          "updatedAt": "2025-12-06T19:03:34.600Z"
+        }
+      }
+    }
+  ],
+  "settings": {
+    "name": "Tex Automationv2011",
+    "email": "compliance@texautomation.com",
+    "phone": "+39 0541.832511 ",
+    "address": "Via Ottorino Respighi, 13 – 47841 Cattolica (RN)"
+  },
+  "logs": []
+}

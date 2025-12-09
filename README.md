@@ -1,36 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TexCompliance Manager
 
-## Getting Started
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 📋 Compliance Coverage
+
+### CRA (Cyber Resilience Act)
+- ✅ Security by Design & Default Configuration
+- ✅ Access Control & Authentication
+- ✅ Data Confidentiality & Integrity
+- ✅ SBOM (Software Bill of Materials)
+- ✅ Vulnerability Handling & Updates
+- ✅ CE Marking & Documentation
+- ✅ And 6 more requirements...
+
+### NIS2 (Network and Information Security 2)
+- ✅ Risk Analysis & InfoSec Policies
+- ✅ Incident Handling & Reporting (24h/72h)
+- ✅ Business Continuity & Disaster Recovery
+- ✅ Supply Chain Security
+- ✅ Cryptography & Encryption
+- ✅ Management Accountability
+- ✅ And 6 more requirements...
+
+## 🏗️ Project Structure
+
+```
+tex-compliance-manager/
+├── src/
+│   ├── app/                    # Next.js App Router pages
+│   │   ├── page.tsx           # Dashboard
+│   │   ├── products/          # Product management
+│   │   ├── assessment/        # Compliance assessments
+│   │   └── actions.ts         # Server actions
+│   ├── components/            # React components
+│   │   ├── ui/               # Reusable UI components
+│   │   ├── layout/           # Layout components
+│   │   ├── ComplianceOverview.tsx
+│   │   ├── StatsCards.tsx
+│   │   └── AssessmentForm.tsx
+│   └── lib/                   # Utilities & data
+│       ├── db.ts             # Database layer
+│       ├── regulations.ts    # Compliance requirements
+│       └── utils.ts          # Helper functions
+├── data/                      # Local database storage
+│   └── db.json               # Product & assessment data
+└── public/                    # Static assets
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 💡 Usage Guide
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Adding a Product
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Click **"Add Product"** on the dashboard
+2. Enter product details:
+   - Name (e.g., "Power A", "SG 4.0")
+   - Type (Hardware/Software/Service)
+   - Description
+3. Click **"Create Product"**
 
-## Learn More
+### Running an Assessment
 
-To learn more about Next.js, take a look at the following resources:
+1. Navigate to **Products** page
+2. Click on a product card
+3. Switch between **CRA** and **NIS2** tabs
+4. Mark requirements as compliant
+5. Click **"Save Progress"**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Monitoring Compliance
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Dashboard**: View overall compliance metrics
+- **Product Cards**: See individual product scores
+- **Progress Rings**: Visual compliance indicators
+- **Activity Feed**: Track recent changes
 
-## Deploy on Vercel
+## 🛠️ Technology Stack
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Framework**: Next.js 16 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4.0
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Forms**: React Hook Form
+- **Notifications**: Sonner
+- **Database**: JSON file-based storage
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📊 Data Storage
+
+All data is stored locally in `data/db.json`. This ensures:
+- ✅ Complete data privacy
+- ✅ No external dependencies
+- ✅ Easy backup and migration
+- ✅ Fast performance
+
+## 🔒 Security Features
+
+- Server-side data validation
+- Type-safe database operations
+- Secure default configurations
+- Input sanitization
+
+## 🎨 Design Philosophy
+
+- **Professional**: Enterprise-grade UI/UX
+- **Intuitive**: Easy navigation and workflows
+- **Responsive**: Works on all screen sizes
+- **Accessible**: WCAG compliant components
+- **Performant**: Optimized animations and rendering
+
